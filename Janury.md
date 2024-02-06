@@ -45,7 +45,7 @@
     * SAVEPOINT
 * ### DQL
     * SELECT
-* ### Filtering and Sorting Data
+* #### Filtering and Sorting Data
     * WHERE 
     * DISTINCT
     * TOP
@@ -56,12 +56,12 @@
         * BETWEEN, IS, LIKE, IN
         * ALL, ANY, SOME, EXISTS
     * ORDER BY
-* ### Summarizing Data
+* #### Summarizing Data
     * GROUP BY
     * HAVING
     * Aggregate Function
         * SUM, MAX, MIN, AVG, COUNT
-* ### Combining Tables
+* #### Combining Tables
     * Inner Join
     * Left Join
     * Right Join
@@ -69,6 +69,6 @@
     * Cross Join
     * Self Join
     * UNION
-* ### Subqueries
+* #### Subqueries
     * Correlated Query
 
