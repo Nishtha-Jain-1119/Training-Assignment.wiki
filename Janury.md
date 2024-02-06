@@ -71,6 +71,7 @@
     * UNION
 * <b>Subqueries</b>
     * Correlated Query
+
 ## Patterns in Data Model
 #### 1. Master - Detail entity
 
@@ -139,3 +140,6 @@ from
 * Store instances of name-value pair attribute for given entity.
 #### 7. Entity Type Attr
 * used to specify which attributes should exist for an entity instance that correspond to the given entityType.
+#### 8. History
+* FromDate and ThruDate attributes are used to maintain data history.
+* When  data becomes outdated, we expire it and generate fresh information.
