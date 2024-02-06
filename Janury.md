@@ -45,7 +45,7 @@
     * SAVEPOINT
 * #### DQL
     * SELECT
-* ##### Filtering and Sorting Data
+* <b>Filtering and Sorting Data</b>
     * WHERE 
     * DISTINCT
     * TOP
@@ -56,12 +56,12 @@
         * BETWEEN, IS, LIKE, IN
         * ALL, ANY, SOME, EXISTS
     * ORDER BY
-* ##### Summarizing Data
+* <b>Summarizing Data</b>
     * GROUP BY
     * HAVING
     * Aggregate Function
         * SUM, MAX, MIN, AVG, COUNT
-* ##### Combining Tables
+* <b>Combining Tables</b>
     * Inner Join
     * Left Join
     * Right Join
@@ -69,7 +69,7 @@
     * Cross Join
     * Self Join
     * UNION
-* ##### Subqueries
+* <b>Subqueries</b>
     * Correlated Query
 ## Patterns in Data Model
 #### 1. Master - Detail entity
