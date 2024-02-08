@@ -6,3 +6,4 @@
     * Service Engine Configuration Guide [here](https://cwiki.apache.org/confluence/display/OFBIZ/Service+Engine+Configuration+Guide)
 * First 5 chapters of UDM Vol 3.
 * Installation and setup of Moqui Framework.
+* Java Tutorial [here](https://www.scaler.com/topics/java/)
