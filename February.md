@@ -7,3 +7,5 @@
 * First 5 chapters of UDM Vol 3.
 * Installation and setup of Moqui Framework.
 * Java Tutorial [here](https://www.scaler.com/topics/java/)
+* XML and XSD fundamentals
+* Entity schema defination of ofbiz
