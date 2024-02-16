@@ -9,7 +9,15 @@
 * Java Tutorial [link](https://www.scaler.com/topics/java/)
 * XML and XSD fundamentals [link](https://www.youtube.com/playlist?list=PLhW3qG5bs-L9DloLUPwC3GdFimY5Ce_gS)
 * Entity schema defination of ofbiz
+* json data of shopify to xml data in ofbiz.
+* ### Moqui Roadmap
 * Moqui Training plan sheet [link](https://docs.google.com/spreadsheets/d/1HQYAZnXGIAvStIEvT6e4UCw_NCv_Qi6nN_GL2JZzicA/edit?usp=sharing)
     * tutorial sessions Moqui on youtube
     * Assignments till 4th level.
-* json data of shopify to xml data in ofbiz.
+- Understand Data model, Product, Order, Shipment, Inventory, Returns, Party and Person.
+- Writing and interpreting view entities.
+- Understanding service, not easy create services but feed preparation
+- Integration capabilities in Moqui like connecting with OFBiz db, and system message capabilities,
+- entire system message flow.
+- NiFi and its use cases.
+- Jolt transform.
